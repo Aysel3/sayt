@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Əlaqə</title>
+</head>
+<body>
+<h1>Əlaqə</h1>
+<a href="index.html">Ana səhifə</a> |
+<a href="isler.html">Xidmətlər</a> |
+<a href="elaqe.html">Əlaqə</a>
+
+<p>Telefon: 055 000 00 00</p>
+<p>Email: info@site.com</p>
+</body>
+</html>

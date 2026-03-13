@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Xidmətlər</title>
+</head>
+<body>
+<h1>Xidmətlərimiz</h1>
+<a href="index.html">Ana səhifə</a> |
+<a href="isler.html">Xidmətlər</a> |
+<a href="elaqe.html">Əlaqə</a>
+
+<ul>
+<li>Veb sayt hazırlanması</li>
+<li>Kompyuter təmiri</li>
+<li>Proqram quraşdırılması</li>
+</ul>
+</body>
+</html>
